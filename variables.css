@@ -1,0 +1,41 @@
+:root {
+  /* Colors: Wafer & Cleanroom Theme */
+  --color-bg-base: #f8f9fa;       /* 밝은 회색/실버 베이스 (웨이퍼 표면 느낌) */
+  --color-bg-white: #ffffff;      /* 순백색 (컨텐츠 영역) */
+  --color-border: #e9ecef;        /* 연한 테두리 (다이 그리드 패턴용) */
+  
+  /* Point Colors: Cleanroom Yellow */
+  --color-accent: #ffc20e;        /* 메인 포인트 옐로우 (클린룸 조명 모티프) */
+  --color-accent-hover: #e0aa00;  /* 호버 시 옐로우 */
+  --color-accent-light: #fff8d6;  /* 아주 연한 옐로우 (배경용) */
+  
+  /* Text Colors */
+  --color-text-main: #212529;     /* 본문 주요 텍스트 */
+  --color-text-sub: #6c757d;      /* 부가 설명 텍스트 */
+  --color-text-muted: #adb5bd;    /* 비활성 텍스트 */
+
+  /* Status Colors (모집상태 배지용) */
+  --color-status-active: #00c853; /* 모집중 (그린) */
+  --color-urgent: #D97706;        /* 마감임박 (주황) */
+  --color-disabled: #b0b8c1;      /* 마감 (회색) */
+  --color-circuit: #3b82f6;       /* 일반 일정 (서킷 블루) */
+
+  /* Typography */
+  --font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.02);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.05);
+  --shadow-lg: 0 10px 20px rgba(0,0,0,0.08);
+
+  /* Radius & Borders */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --color-line: #dee2e6;
+
+  /* Wafer Grid Pattern */
+  --wafer-grid-size: 40px;
+  --wafer-pattern: linear-gradient(to right, var(--color-border) 1px, transparent 1px),
+                   linear-gradient(to bottom, var(--color-border) 1px, transparent 1px);
+}

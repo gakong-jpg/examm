@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>로그인 - 반도체 인재양성 부트캠프</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <style>
+    .login-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .login-box {
+      background: var(--color-bg-white);
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-md);
+      padding: 48px 40px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+    .login-logo {
+      margin-bottom: 24px;
+    }
+    .login-logo strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--color-text-sub);
+    }
+    .login-logo span {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--color-text-main);
+      letter-spacing: -0.5px;
+    }
+    .login-desc {
+      font-size: 0.95rem;
+      color: var(--color-text-sub);
+      margin-bottom: 32px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-text-sub);
+      margin-bottom: 8px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 1rem;
+      transition: border-color 0.2s ease;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-circuit);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+    .btn-login {
+      width: 100%;
+      margin-top: 16px;
+    }
+    .login-footer {
+      margin-top: 24px;
+      font-size: 0.9rem;
+    }
+    .login-footer a {
+      color: var(--color-circuit);
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+    .login-footer a:hover {
+      text-decoration: underline;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body class="wafer-bg fade-in is-visible">
+  <div class="login-container">
+    <div class="login-box">
+      <div class="login-logo">
+        <strong>동양미래대학교</strong>
+        <span>반도체부트캠프</span>
+      </div>
+      <p class="login-desc">반도체부트캠프 신청을 위해 로그인해주세요</p>
+      
+      <form action="#" method="POST" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="studentId">학번 (또는 아이디)</label>
+          <input type="text" id="studentId" class="form-control" placeholder="학번을 입력하세요">
+        </div>
+        <div class="form-group">
+          <label for="password">비밀번호</label>
+          <input type="password" id="password" class="form-control" placeholder="비밀번호를 입력하세요">
+        </div>
+        <button type="submit" class="btn-card btn-login">로그인</button>
+      </form>
+      
+      <div class="login-footer">
+        <a href="./index.html">&larr; 메인으로 돌아가기</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
